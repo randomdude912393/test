@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "water",
+  "version": "3.0.0-offline-safe",
+  "name": "Water Client Offline Safe",
+  "description": "Minimal offline-only replacement build. Original client modules are not included.",
+  "authors": ["Capy"],
+  "license": "CC0-1.0",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.water.WaterClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": ">=1.21.11",
+    "java": ">=21"
+  }
+}
