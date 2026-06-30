@@ -1,0 +1,22 @@
+{
+  "module.toggle_on": {
+    "sounds": [
+      {
+        "name": "water:module_toggle",
+        "volume": 1.0,
+        "pitch": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "module.toggle_off": {
+    "sounds": [
+      {
+        "name": "water:module_toggle",
+        "volume": 1.0,
+        "pitch": 0.8,
+        "stream": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "mappings": {
+    "com/water/mixin/PlayerListHudMixin": {
+      "render": "Lnet/minecraft/class_355;method_1919(Lnet/minecraft/class_332;ILnet/minecraft/class_269;Lnet/minecraft/class_266;)V"
+    },
+    "com/water/mixin/EntityMixin": {
+      "shouldRender(D)Z": "Lnet/minecraft/class_1297;method_5640(D)Z",
+      "getName": "Lnet/minecraft/class_1297;method_5477()Lnet/minecraft/class_2561;",
+      "changeLookDirection": "Lnet/minecraft/class_1297;method_5872(DD)V",
+      "getDisplayName": "Lnet/minecraft/class_1297;method_5476()Lnet/minecraft/class_2561;",
+      "isSneaking": "Lnet/minecraft/class_1297;method_5715()Z"
+    },
+    "com/water/mixin/WeatherRenderingMixin": {
+      "buildPrecipitationPieces": "Lnet/minecraft/class_9976;method_62315(Lnet/minecraft/class_1937;IFLnet/minecraft/class_243;Lnet/minecraft/class_12077;)V",
+      "addParticlesAndSound": "Lnet/minecraft/class_9976;method_62319(Lnet/minecraft/class_638;Lnet/minecraft/class_4184;ILnet/minecraft/class_4066;I)V",
+      "Lnet/minecraft/client/render/WeatherRendering;getPrecipitationAt(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/world/biome/Biome$Precipitation;": "Lnet/minecraft/class_9976;method_62317(Lnet/minecraft/class_1937;Lnet/minecraft/class_2338;)Lnet/minecraft/class_1959$class_1963;",
+      "getPrecipitationAt": "method_62317(Lnet/minecraft/class_1937;Lnet/minecraft/class_2338;)Lnet/minecraft/class_1959$class_1963;"
+    },
+    "com/water/mixin/MouseMixin": {
+      "onCursorPos": "Lnet/minecraft/class_312;method_1600(JDD)V",
+      "onMouseScroll": "Lnet/minecraft/class_312;method_1598(JDD)V",
+      "onMouseButton": "Lnet/minecraft/class_312;method_1601(JLnet/minecraft/class_11910;I)V"
+    },
+    "com/water/mixin/GameRendererMixin": {
+      "getBasicProjectionMatrix": "Lnet/minecraft/class_757;method_22973(F)Lorg/joml/Matrix4f;"
+    },
+    "com/water/mixin/WorldMixin": {
+      "getThunderGradient": "Lnet/minecraft/class_1937;method_8478(F)F",
+      "getRainGradient": "Lnet/minecraft/class_1937;method_8430(F)F",
+      "playSoundClient(DDDLnet/minecraft/sound/SoundEvent;Lnet/minecraft/sound/SoundCategory;FFZ)V": "Lnet/minecraft/class_1937;method_8486(DDDLnet/minecraft/class_3414;Lnet/minecraft/class_3419;FFZ)V",
+      "playSoundAtBlockCenterClient(Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/sound/SoundEvent;Lnet/minecraft/sound/SoundCategory;FFZ)V": "Lnet/minecraft/class_1937;method_45446(Lnet/minecraft/class_2338;Lnet/minecraft/class_3414;Lnet/minecraft/class_3419;FFZ)V"
+    },
+    "com/water/mixin/TextRendererMixin": {
+      "drawWithOutline(Lnet/minecraft/text/OrderedText;FFIILorg/joml/Matrix4f;Lnet/minecraft/client/render/VertexConsumerProvider;I)V": "Lnet/minecraft/class_327;method_37296(Lnet/minecraft/class_5481;FFIILorg/joml/Matrix4f;Lnet/minecraft/class_4597;I)V",
+      "getWidth(Ljava/lang/String;)I": "Lnet/minecraft/class_327;method_1727(Ljava/lang/String;)I",
+      "getWidth(Lnet/minecraft/text/StringVisitable;)I": "Lnet/minecraft/class_327;method_27525(Lnet/minecraft/class_5348;)I",
+      "prepare(Lnet/minecraft/text/OrderedText;FFIZZI)Lnet/minecraft/client/font/TextRenderer$GlyphDrawable;": "Lnet/minecraft/class_327;method_71795(Lnet/minecraft/class_5481;FFIZZI)Lnet/minecraft/class_327$class_11465;",
+      "getWidth(Lnet/minecraft/text/OrderedText;)I": "Lnet/minecraft/class_327;method_30880(Lnet/minecraft/class_5481;)I",
+      "prepare(Ljava/lang/String;FFIZI)Lnet/minecraft/client/font/TextRenderer$GlyphDrawable;": "Lnet/minecraft/class_327;method_71796(Ljava/lang/String;FFIZI)Lnet/minecraft/class_327$class_11465;"
+    },
+    "com/water/mixin/LightningEntityRendererMixin": {
+      "render(Lnet/minecraft/client/render/entity/state/LightningEntityRenderState;Lnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/command/OrderedRenderCommandQueue;Lnet/minecraft/client/render/state/CameraRenderState;)V": "Lnet/minecraft/class_919;method_4034(Lnet/minecraft/class_10041;Lnet/minecraft/class_4587;Lnet/minecraft/class_11659;Lnet/minecraft/class_12075;)V"
+    },
+    "com/water/mixin/ClientConnectionMixin": {
+      "handlePacket": "Lnet/minecraft/class_2535;method_10759(Lnet/minecraft/class_2596;Lnet/minecraft/class_2547;)V",
+      "send(Lnet/minecraft/network/packet/Packet;Lio/netty/channel/ChannelFutureListener;Z)V": "Lnet/minecraft/class_2535;method_52906(Lnet/minecraft/class_2596;Lio/netty/channel/ChannelFutureListener;Z)V"
+    },
+    "com/water/mixin/AbstractClientPlayerEntityMixin": {
+      "getSkin": "Lnet/minecraft/class_742;method_52814()Lnet/minecraft/class_8685;"
+    },
+    "com/water/mixin/PlayerEntityRendererMixin": {
+      "renderLabelIfPresent": "Lnet/minecraft/class_1007;method_4213(Lnet/minecraft/class_10055;Lnet/minecraft/class_4587;Lnet/minecraft/class_11659;Lnet/minecraft/class_12075;)V"
+    },
+    "com/water/mixin/InputAccessor": {
+      "movementVector": "field_55868:Lnet/minecraft/class_241;",
+      "playerInput": "field_54155:Lnet/minecraft/class_10185;"
+    },
+    "com/water/mixin/ClientPlayerEntityMixin": {
+      "tickMovement": "Lnet/minecraft/class_746;method_6007()V"
+    },
+    "com/water/mixin/ChatHudMixin": {
+      "addMessage": "Lnet/minecraft/class_338;method_1812(Lnet/minecraft/class_2561;)V"
+    },
+    "com/water/mixin/ChatScreenMixin": {
+      "mouseClicked": "Lnet/minecraft/class_408;method_25402(Lnet/minecraft/class_11909;Z)Z",
+      "render": "Lnet/minecraft/class_408;method_25394(Lnet/minecraft/class_332;IIF)V"
+    },
+    "com/water/mixin/CameraMixin": {
+      "isThirdPerson": "Lnet/minecraft/class_4184;method_19333()Z",
+      "update": "Lnet/minecraft/class_4184;method_19321(Lnet/minecraft/class_1937;Lnet/minecraft/class_1297;ZZF)V"
+    },
+    "com/water/mixin/MinecraftClientAccessor": {
+      "itemUseCooldown": "field_1752:I"
+    },
+    "com/water/mixin/ClientWorldMixin": {
+      "getLightningTicksLeft": "Lnet/minecraft/class_638;method_23789()I"
+    },
+    "com/water/mixin/EntityRendererMixin": {
+      "renderLabelIfPresent": "Lnet/minecraft/class_897;method_3926(Lnet/minecraft/class_10017;Lnet/minecraft/class_4587;Lnet/minecraft/class_11659;Lnet/minecraft/class_12075;)V",
+      "updateRenderState": "Lnet/minecraft/class_897;method_62354(Lnet/minecraft/class_1297;Lnet/minecraft/class_10017;F)V",
+      "getShadowRadius": "Lnet/minecraft/class_897;method_55831(Lnet/minecraft/class_10017;)F"
+    },
+    "com/water/mixin/KeyboardInputMixin": {
+      "tick()V": "Lnet/minecraft/class_743;method_3129()V"
+    },
+    "com/water/mixin/PlayerListEntryMixin": {
+      "getDisplayName": "Lnet/minecraft/class_640;method_2971()Lnet/minecraft/class_2561;",
+      "getSkinTextures": "Lnet/minecraft/class_640;method_52810()Lnet/minecraft/class_8685;"
+    },
+    "com/water/mixin/WorldRendererMixin": {
+      "renderWeather": "Lnet/minecraft/class_761;method_62203(Lnet/minecraft/class_9909;Lcom/mojang/blaze3d/buffers/GpuBufferSlice;)V",
+      "render": "Lnet/minecraft/class_761;method_22710(Lnet/minecraft/class_9922;Lnet/minecraft/class_9779;ZLnet/minecraft/class_4184;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;Lcom/mojang/blaze3d/buffers/GpuBufferSlice;Lorg/joml/Vector4f;Z)V"
+    },
+    "com/water/mixin/LabelCommandRendererMixin": {
+      "Lnet/minecraft/client/font/TextRenderer;draw(Lnet/minecraft/text/Text;FFIZLorg/joml/Matrix4f;Lnet/minecraft/client/render/VertexConsumerProvider;Lnet/minecraft/client/font/TextRenderer$TextLayerType;II)V": "Lnet/minecraft/class_327;method_27522(Lnet/minecraft/class_2561;FFIZLorg/joml/Matrix4f;Lnet/minecraft/class_4597;Lnet/minecraft/class_327$class_6415;II)V",
+      "render": "Lnet/minecraft/class_11689;method_73014(Lnet/minecraft/class_11788;Lnet/minecraft/class_4597$class_4598;Lnet/minecraft/class_327;)V"
+    },
+    "com/water/mixin/MinecraftClientAttackMixin": {
+      "handleInputEvents": "Lnet/minecraft/class_310;method_1508()V"
+    },
+    "com/water/mixin/LivingEntityMixin": {
+      "getHandSwingDuration": "Lnet/minecraft/class_1309;method_6028()I"
+    },
+    "com/water/mixin/HandledScreenAccessor": {
+      "focusedSlot": "field_2787:Lnet/minecraft/class_1735;"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "com/water/mixin/PlayerListHudMixin": {
+        "render": "Lnet/minecraft/class_355;method_1919(Lnet/minecraft/class_332;ILnet/minecraft/class_269;Lnet/minecraft/class_266;)V"
+      },
+      "com/water/mixin/EntityMixin": {
+        "shouldRender(D)Z": "Lnet/minecraft/class_1297;method_5640(D)Z",
+        "getName": "Lnet/minecraft/class_1297;method_5477()Lnet/minecraft/class_2561;",
+        "changeLookDirection": "Lnet/minecraft/class_1297;method_5872(DD)V",
+        "getDisplayName": "Lnet/minecraft/class_1297;method_5476()Lnet/minecraft/class_2561;",
+        "isSneaking": "Lnet/minecraft/class_1297;method_5715()Z"
+      },
+      "com/water/mixin/WeatherRenderingMixin": {
+        "buildPrecipitationPieces": "Lnet/minecraft/class_9976;method_62315(Lnet/minecraft/class_1937;IFLnet/minecraft/class_243;Lnet/minecraft/class_12077;)V",
+        "addParticlesAndSound": "Lnet/minecraft/class_9976;method_62319(Lnet/minecraft/class_638;Lnet/minecraft/class_4184;ILnet/minecraft/class_4066;I)V",
+        "Lnet/minecraft/client/render/WeatherRendering;getPrecipitationAt(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/world/biome/Biome$Precipitation;": "Lnet/minecraft/class_9976;method_62317(Lnet/minecraft/class_1937;Lnet/minecraft/class_2338;)Lnet/minecraft/class_1959$class_1963;",
+        "getPrecipitationAt": "method_62317(Lnet/minecraft/class_1937;Lnet/minecraft/class_2338;)Lnet/minecraft/class_1959$class_1963;"
+      },
+      "com/water/mixin/MouseMixin": {
+        "onCursorPos": "Lnet/minecraft/class_312;method_1600(JDD)V",
+        "onMouseScroll": "Lnet/minecraft/class_312;method_1598(JDD)V",
+        "onMouseButton": "Lnet/minecraft/class_312;method_1601(JLnet/minecraft/class_11910;I)V"
+      },
+      "com/water/mixin/GameRendererMixin": {
+        "getBasicProjectionMatrix": "Lnet/minecraft/class_757;method_22973(F)Lorg/joml/Matrix4f;"
+      },
+      "com/water/mixin/WorldMixin": {
+        "getThunderGradient": "Lnet/minecraft/class_1937;method_8478(F)F",
+        "getRainGradient": "Lnet/minecraft/class_1937;method_8430(F)F",
+        "playSoundClient(DDDLnet/minecraft/sound/SoundEvent;Lnet/minecraft/sound/SoundCategory;FFZ)V": "Lnet/minecraft/class_1937;method_8486(DDDLnet/minecraft/class_3414;Lnet/minecraft/class_3419;FFZ)V",
+        "playSoundAtBlockCenterClient(Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/sound/SoundEvent;Lnet/minecraft/sound/SoundCategory;FFZ)V": "Lnet/minecraft/class_1937;method_45446(Lnet/minecraft/class_2338;Lnet/minecraft/class_3414;Lnet/minecraft/class_3419;FFZ)V"
+      },
+      "com/water/mixin/TextRendererMixin": {
+        "drawWithOutline(Lnet/minecraft/text/OrderedText;FFIILorg/joml/Matrix4f;Lnet/minecraft/client/render/VertexConsumerProvider;I)V": "Lnet/minecraft/class_327;method_37296(Lnet/minecraft/class_5481;FFIILorg/joml/Matrix4f;Lnet/minecraft/class_4597;I)V",
+        "getWidth(Ljava/lang/String;)I": "Lnet/minecraft/class_327;method_1727(Ljava/lang/String;)I",
+        "getWidth(Lnet/minecraft/text/StringVisitable;)I": "Lnet/minecraft/class_327;method_27525(Lnet/minecraft/class_5348;)I",
+        "prepare(Lnet/minecraft/text/OrderedText;FFIZZI)Lnet/minecraft/client/font/TextRenderer$GlyphDrawable;": "Lnet/minecraft/class_327;method_71795(Lnet/minecraft/class_5481;FFIZZI)Lnet/minecraft/class_327$class_11465;",
+        "getWidth(Lnet/minecraft/text/OrderedText;)I": "Lnet/minecraft/class_327;method_30880(Lnet/minecraft/class_5481;)I",
+        "prepare(Ljava/lang/String;FFIZI)Lnet/minecraft/client/font/TextRenderer$GlyphDrawable;": "Lnet/minecraft/class_327;method_71796(Ljava/lang/String;FFIZI)Lnet/minecraft/class_327$class_11465;"
+      },
+      "com/water/mixin/LightningEntityRendererMixin": {
+        "render(Lnet/minecraft/client/render/entity/state/LightningEntityRenderState;Lnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/command/OrderedRenderCommandQueue;Lnet/minecraft/client/render/state/CameraRenderState;)V": "Lnet/minecraft/class_919;method_4034(Lnet/minecraft/class_10041;Lnet/minecraft/class_4587;Lnet/minecraft/class_11659;Lnet/minecraft/class_12075;)V"
+      },
+      "com/water/mixin/ClientConnectionMixin": {
+        "handlePacket": "Lnet/minecraft/class_2535;method_10759(Lnet/minecraft/class_2596;Lnet/minecraft/class_2547;)V",
+        "send(Lnet/minecraft/network/packet/Packet;Lio/netty/channel/ChannelFutureListener;Z)V": "Lnet/minecraft/class_2535;method_52906(Lnet/minecraft/class_2596;Lio/netty/channel/ChannelFutureListener;Z)V"
+      },
+      "com/water/mixin/AbstractClientPlayerEntityMixin": {
+        "getSkin": "Lnet/minecraft/class_742;method_52814()Lnet/minecraft/class_8685;"
+      },
+      "com/water/mixin/PlayerEntityRendererMixin": {
+        "renderLabelIfPresent": "Lnet/minecraft/class_1007;method_4213(Lnet/minecraft/class_10055;Lnet/minecraft/class_4587;Lnet/minecraft/class_11659;Lnet/minecraft/class_12075;)V"
+      },
+      "com/water/mixin/InputAccessor": {
+        "movementVector": "field_55868:Lnet/minecraft/class_241;",
+        "playerInput": "field_54155:Lnet/minecraft/class_10185;"
+      },
+      "com/water/mixin/ClientPlayerEntityMixin": {
+        "tickMovement": "Lnet/minecraft/class_746;method_6007()V"
+      },
+      "com/water/mixin/ChatHudMixin": {
+        "addMessage": "Lnet/minecraft/class_338;method_1812(Lnet/minecraft/class_2561;)V"
+      },
+      "com/water/mixin/ChatScreenMixin": {
+        "mouseClicked": "Lnet/minecraft/class_408;method_25402(Lnet/minecraft/class_11909;Z)Z",
+        "render": "Lnet/minecraft/class_408;method_25394(Lnet/minecraft/class_332;IIF)V"
+      },
+      "com/water/mixin/CameraMixin": {
+        "isThirdPerson": "Lnet/minecraft/class_4184;method_19333()Z",
+        "update": "Lnet/minecraft/class_4184;method_19321(Lnet/minecraft/class_1937;Lnet/minecraft/class_1297;ZZF)V"
+      },
+      "com/water/mixin/MinecraftClientAccessor": {
+        "itemUseCooldown": "field_1752:I"
+      },
+      "com/water/mixin/ClientWorldMixin": {
+        "getLightningTicksLeft": "Lnet/minecraft/class_638;method_23789()I"
+      },
+      "com/water/mixin/EntityRendererMixin": {
+        "renderLabelIfPresent": "Lnet/minecraft/class_897;method_3926(Lnet/minecraft/class_10017;Lnet/minecraft/class_4587;Lnet/minecraft/class_11659;Lnet/minecraft/class_12075;)V",
+        "updateRenderState": "Lnet/minecraft/class_897;method_62354(Lnet/minecraft/class_1297;Lnet/minecraft/class_10017;F)V",
+        "getShadowRadius": "Lnet/minecraft/class_897;method_55831(Lnet/minecraft/class_10017;)F"
+      },
+      "com/water/mixin/KeyboardInputMixin": {
+        "tick()V": "Lnet/minecraft/class_743;method_3129()V"
+      },
+      "com/water/mixin/PlayerListEntryMixin": {
+        "getDisplayName": "Lnet/minecraft/class_640;method_2971()Lnet/minecraft/class_2561;",
+        "getSkinTextures": "Lnet/minecraft/class_640;method_52810()Lnet/minecraft/class_8685;"
+      },
+      "com/water/mixin/WorldRendererMixin": {
+        "renderWeather": "Lnet/minecraft/class_761;method_62203(Lnet/minecraft/class_9909;Lcom/mojang/blaze3d/buffers/GpuBufferSlice;)V",
+        "render": "Lnet/minecraft/class_761;method_22710(Lnet/minecraft/class_9922;Lnet/minecraft/class_9779;ZLnet/minecraft/class_4184;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;Lcom/mojang/blaze3d/buffers/GpuBufferSlice;Lorg/joml/Vector4f;Z)V"
+      },
+      "com/water/mixin/LabelCommandRendererMixin": {
+        "Lnet/minecraft/client/font/TextRenderer;draw(Lnet/minecraft/text/Text;FFIZLorg/joml/Matrix4f;Lnet/minecraft/client/render/VertexConsumerProvider;Lnet/minecraft/client/font/TextRenderer$TextLayerType;II)V": "Lnet/minecraft/class_327;method_27522(Lnet/minecraft/class_2561;FFIZLorg/joml/Matrix4f;Lnet/minecraft/class_4597;Lnet/minecraft/class_327$class_6415;II)V",
+        "render": "Lnet/minecraft/class_11689;method_73014(Lnet/minecraft/class_11788;Lnet/minecraft/class_4597$class_4598;Lnet/minecraft/class_327;)V"
+      },
+      "com/water/mixin/MinecraftClientAttackMixin": {
+        "handleInputEvents": "Lnet/minecraft/class_310;method_1508()V"
+      },
+      "com/water/mixin/LivingEntityMixin": {
+        "getHandSwingDuration": "Lnet/minecraft/class_1309;method_6028()I"
+      },
+      "com/water/mixin/HandledScreenAccessor": {
+        "focusedSlot": "field_2787:Lnet/minecraft/class_1735;"
+      }
+    }
+  }
+}
